@@ -21,4 +21,5 @@ where = ["src"]
 [tool.uv.workspace]
 members = [
     "Day4",
+    "Day5",
 ]

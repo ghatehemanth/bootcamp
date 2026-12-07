@@ -1,0 +1,203 @@
+
+[
+  {
+    "id": 1,
+    "complaint": "The MRI machine at Apollo Hospital has stopped working during an ongoing patient scan.",
+    "expected": {
+      "equipment": "MRI machine",
+      "urgency": "High",
+      "hospital": "Apollo Hospital",
+      "next_action": "Immediately notify the biomedical engineering team and arrange urgent maintenance"
+    }
+  },
+  {
+    "id": 2,
+    "complaint": "The ultrasound machine in the radiology department at City Care Hospital occasionally flickers, but it is still functioning.",
+    "expected": {
+      "equipment": "Ultrasound machine",
+      "urgency": "Medium",
+      "hospital": "City Care Hospital",
+      "next_action": "Schedule a maintenance inspection to diagnose the intermittent display flickering"
+    }
+  },
+{
+  "id": 3,
+  "complaint": "The ECG machine at Green Valley Hospital has a minor scratch on its outer casing. It is working normally.",
+  "expected": {
+    "equipment": "ECG machine",
+    "urgency": "Low",
+    "hospital": "Green Valley Hospital",
+    "next_action": "Inspect the casing for further damage and verify that the machine is functioning normally"
+  }
+},
+{
+  "id": 4,
+  "complaint": "The ventilator in the ICU at Sunrise Hospital has suddenly stopped delivering air to a patient.",
+  "expected": {
+    "equipment": "Ventilator",
+    "urgency": "High",
+    "hospital": "Sunrise Hospital",
+    "next_action": "Immediately alert the clinical team and biomedical engineering team and follow emergency patient-safety procedures"
+  }
+},
+{
+  "id": 5,
+  "complaint": "The blood pressure monitor at Metro Hospital takes longer than usual to display readings, but it eventually works.",
+  "expected": {
+    "equipment": "Blood pressure monitor",
+    "urgency": "Medium",
+    "hospital": "Metro Hospital",
+    "next_action": "Arrange a maintenance inspection to investigate the delayed readings"
+  }
+},
+{
+  "id": 6,
+  "complaint": "The X-ray machine at Lakeside Hospital is making unusual grinding noises during operation.",
+  "expected": {
+    "equipment": "X-ray machine",
+    "urgency": "Medium",
+    "hospital": "Lakeside Hospital",
+    "next_action": "Schedule a maintenance inspection to investigate the unusual grinding noise"
+  }
+},
+{
+  "id": 7,
+  "complaint": "A patient monitor in the emergency ward has completely stopped displaying vital signs.",
+  "expected": {
+    "equipment": "Patient monitor",
+    "urgency": "High",
+    "hospital": null,
+    "next_action": "Immediately alert the clinical team and arrange urgent biomedical engineering support"
+  }
+},
+{
+  "id": 8,
+  "complaint": "The autoclave at Central Hospital has a faded label on its exterior, but it is operating normally.",
+  "expected": {
+    "equipment": "Autoclave",
+    "urgency": "Low",
+    "hospital": "Central Hospital",
+    "next_action": "Replace the faded label and verify that equipment identification remains clear"
+  }
+},
+{
+  "id": 9,
+  "complaint": "The infusion pump at Westside Hospital occasionally displays an error code but continues delivering medication.",
+  "expected": {
+    "equipment": "Infusion pump",
+    "urgency": "Medium",
+    "hospital": "Westside Hospital",
+    "next_action": "Arrange an urgent technical inspection to investigate the intermittent error code and verify safe operation"
+  }
+},
+{
+  "id": 10,
+  "complaint": "The defibrillator at Riverside Hospital will not power on during its routine readiness check.",
+  "expected": {
+    "equipment": "Defibrillator",
+    "urgency": "High",
+    "hospital": "Riverside Hospital",
+    "next_action": "Remove the device from service, alert the clinical team, and arrange immediate biomedical engineering support"
+  }
+},
+{
+  "id": 11,
+  "complaint": "Staff at Northside Hospital report that the CT scanner has been shutting down unexpectedly between scans.",
+  "expected": {
+    "equipment": "CT scanner",
+    "urgency": "Medium",
+    "hospital": "Northside Hospital",
+    "next_action": "Schedule a maintenance inspection to diagnose the unexpected shutdowns"
+  }
+},
+{
+  "id": 12,
+  "complaint": "The operating theatre's surgical light at Hillview Hospital has completely stopped working during a procedure.",
+  "expected": {
+    "equipment": "Surgical light",
+    "urgency": "High",
+    "hospital": "Hillview Hospital",
+    "next_action": "Immediately alert the surgical team and arrange an alternative light source and urgent maintenance"
+  }
+},
+{
+  "id": 13,
+  "complaint": "The weighing scale in the outpatient department has a slightly cracked plastic cover, but readings appear normal.",
+  "expected": {
+    "equipment": "Weighing scale",
+    "urgency": "Low",
+    "hospital": null,
+    "next_action": "Inspect the cracked cover and verify that the scale remains safe and accurate to use"
+  }
+},
+{
+  "id": 14,
+  "complaint": "The laboratory centrifuge at Prime Diagnostics is vibrating more than usual when running.",
+  "expected": {
+    "equipment": "Laboratory centrifuge",
+    "urgency": "Medium",
+    "hospital": "Prime Diagnostics",
+    "next_action": "Arrange a maintenance inspection to investigate the excessive vibration"
+  }
+},
+{
+  "id": 15,
+  "complaint": "The anesthesia machine at Hope Medical Center is showing a system failure warning and cannot be used.",
+  "expected": {
+    "equipment": "Anesthesia machine",
+    "urgency": "High",
+    "hospital": "Hope Medical Center",
+    "next_action": "Remove the machine from service, alert the clinical team, and arrange immediate biomedical engineering support"
+  }
+},
+{
+  "id": 16,
+  "complaint": "The pulse oximeter at Silverline Hospital gives inconsistent oxygen saturation readings occasionally.",
+  "expected": {
+    "equipment": "Pulse oximeter",
+    "urgency": "Medium",
+    "hospital": "Silverline Hospital",
+    "next_action": "Arrange a technical inspection to investigate inconsistent readings and verify measurement accuracy"
+  }
+},
+{
+  "id": 17,
+  "complaint": "The hospital bed in Ward 3 at Oakwood Hospital has a small paint chip on its side rail. It functions normally.",
+  "expected": {
+    "equipment": "Hospital bed",
+    "urgency": "Low",
+    "hospital": "Oakwood Hospital",
+    "next_action": "Inspect the chipped area and verify that the bed and side rails remain safe to use"
+  }
+},
+{
+  "id": 18,
+  "complaint": "The dialysis machine at St. Mary's Hospital has stopped functioning while a treatment session is underway.",
+  "expected": {
+    "equipment": "Dialysis machine",
+    "urgency": "High",
+    "hospital": "St. Mary's Hospital",
+    "next_action": "Immediately alert the clinical team and biomedical engineering team and follow patient-safety procedures"
+  }
+},
+{
+  "id": 19,
+  "complaint": "The printer connected to the laboratory analyzer at City General Hospital occasionally produces faint printouts.",
+  "expected": {
+    "equipment": "Laboratory printer",
+    "urgency": "Low",
+    "hospital": "City General Hospital",
+    "next_action": "Inspect the printer and arrange routine maintenance or replacement of its consumables"
+  }
+},
+{
+  "id": 20,
+  "complaint": "The oxygen concentrator in the recovery room is producing an intermittent alarm, although it continues operating.",
+  "expected": {
+    "equipment": "Oxygen concentrator",
+    "urgency": "High",
+    "hospital": null,
+    "next_action": "Alert the clinical team immediately and arrange urgent inspection while ensuring an appropriate alternative oxygen source is available"
+  }
+}
+]
