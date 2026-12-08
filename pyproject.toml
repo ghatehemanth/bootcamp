@@ -22,4 +22,5 @@ where = ["src"]
 members = [
     "Day4",
     "Day5",
+    "Day7",
 ]
