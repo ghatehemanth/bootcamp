@@ -1,0 +1,52 @@
+[
+  {
+    "query_id": 1,
+    "question": "I forgot the password for my college account. How can I get back in?",
+    "expected_faq_id": 1
+  },
+  {
+    "query_id": 2,
+    "question": "My attendance is showing absent for a lecture I attended. How can this be fixed?",
+    "expected_faq_id": 13
+  },
+  {
+    "query_id": 3,
+    "question": "When and where can I see the dates of my semester exams?",
+    "expected_faq_id": 21
+  },
+  {
+    "query_id": 4,
+    "question": "The money left my bank account but my college fee is still showing as pending.",
+    "expected_faq_id": 33
+  },
+  {
+    "query_id": 5,
+    "question": "I need the document that allows me to enter the examination hall.",
+    "expected_faq_id": 22
+  },
+  {
+    "query_id": 6,
+    "question": "Where do teachers upload notes and study resources for a subject?",
+    "expected_faq_id": 39
+  },
+  {
+    "query_id": 7,
+    "question": "I uploaded my coursework. How do I know the LMS received it?",
+    "expected_faq_id": 43
+  },
+  {
+    "query_id": 8,
+    "question": "I want to challenge the marks I got in a subject. Where do I apply?",
+    "expected_faq_id": 25
+  },
+  {
+    "query_id": 9,
+    "question": "How much do I still need to pay for this semester?",
+    "expected_faq_id": 34
+  },
+  {
+    "query_id": 10,
+    "question": "Can I find out if a particular book is currently in the library?",
+    "expected_faq_id": 49
+  }
+]

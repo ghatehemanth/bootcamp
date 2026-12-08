@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "question": "How do I reset my student portal password?",
+    "answer": "Open the portal login page, select Forgot Password, and follow the reset link sent to your registered email address."
+  },
+  {
+    "id": 2,
+    "question": "What should I do if my student portal account is locked?",
+    "answer": "Wait 15 minutes after repeated failed login attempts, then try again. If it remains locked, contact the IT helpdesk."
+  },
+  {
+    "id": 3,
+    "question": "How can I update my registered email address?",
+    "answer": "Log in, open Profile Settings, edit your email address, and verify the change using the confirmation link."
+  },
+  {
+    "id": 4,
+    "question": "I cannot log in even though my password is correct. What should I do?",
+    "answer": "Check that your student ID is entered correctly and that Caps Lock is off. If the issue continues, contact the IT helpdesk."
+  },
+  {
+    "id": 5,
+    "question": "Where can I find my student identification number?",
+    "answer": "Your student ID is printed on your college ID card and is also available under Profile in the student portal."
+  },
+  {
+    "id": 6,
+    "question": "How do I change my portal profile photo?",
+    "answer": "Open Profile Settings, choose Edit Profile Photo, upload an image, and save your changes."
+  },
+  {
+    "id": 7,
+    "question": "How can I enable two-factor authentication?",
+    "answer": "Open Account Security, select Two-Factor Authentication, and follow the instructions to register your authentication method."
+  },
+  {
+    "id": 8,
+    "question": "How do I sign out of the student portal?",
+    "answer": "Select your profile icon in the top-right corner and choose Log Out."
+  },
+  {
+    "id": 9,
+    "question": "Who should I contact if the portal website is unavailable?",
+    "answer": "Contact the college IT helpdesk and include the time of the issue and a screenshot if possible."
+  },
+  {
+    "id": 10,
+    "question": "Can I access the student portal from my phone?",
+    "answer": "Yes. Open the portal in a mobile browser and sign in using your student credentials."
+  },
+  {
+    "id": 11,
+    "question": "Where can I check my attendance percentage?",
+    "answer": "Open Academics and select Attendance to view your subject-wise attendance percentage."
+  },
+  {
+    "id": 12,
+    "question": "How do I see my subject-wise attendance record?",
+    "answer": "Go to Academics, open Attendance, and select a subject to see the dates and attendance entries."
+  },
+  {
+    "id": 13,
+    "question": "What should I do if my attendance is marked absent by mistake?",
+    "answer": "Contact the subject faculty member with the course, date, and supporting evidence and request a correction."
+  },
+  {
+    "id": 14,
+    "question": "Where can I find the minimum attendance requirement?",
+    "answer": "Check the Academic Regulations section of the portal or consult your department office for the applicable requirement."
+  },
+  {
+    "id": 15,
+    "question": "How can I download my attendance report?",
+    "answer": "Open Academics, select Attendance, and use the Download Report option."
+  },
+  {
+    "id": 16,
+    "question": "Where is my class timetable available?",
+    "answer": "Open Academics and select Timetable to view your current weekly class schedule."
+  },
+  {
+    "id": 17,
+    "question": "How can I check whether a classroom has changed?",
+    "answer": "Check the latest timetable announcement in the portal and confirm with your department if the change is unclear."
+  },
+  {
+    "id": 18,
+    "question": "Where can I see the academic calendar?",
+    "answer": "Open Academics and select Academic Calendar to view semester dates, holidays, and important academic events."
+  },
+  {
+    "id": 19,
+    "question": "How do I find my assigned faculty advisor?",
+    "answer": "Open Student Profile and look for the Faculty Advisor section. Contact your department office if it is not listed."
+  },
+  {
+    "id": 20,
+    "question": "How can I request an attendance correction?",
+    "answer": "Submit an attendance correction request through the Academics section with the subject, date, and reason."
+  },
+  {
+    "id": 21,
+    "question": "Where can I find the examination timetable?",
+    "answer": "Open Examinations and select Exam Timetable to view published examination dates and session details."
+  },
+  {
+    "id": 22,
+    "question": "How do I download my examination hall ticket?",
+    "answer": "Open Examinations, select Hall Ticket, and download it once it has been released and all required conditions are met."
+  },
+  {
+    "id": 23,
+    "question": "What should I do if my hall ticket is not available?",
+    "answer": "Check whether hall tickets have been released and whether any required fee or registration step is pending. Contact the examination office if the issue continues."
+  },
+  {
+    "id": 24,
+    "question": "Where can I check my semester results?",
+    "answer": "Open Examinations and select Results to view published semester results."
+  },
+  {
+    "id": 25,
+    "question": "How can I apply for revaluation of an answer script?",
+    "answer": "Open Examinations, select Revaluation Application, choose the subject, and submit the request before the published deadline."
+  },
+  {
+    "id": 26,
+    "question": "How do I apply for a photocopy of my answer script?",
+    "answer": "Use the Answer Script Photocopy option under Examinations and submit the application within the announced application window."
+  },
+  {
+    "id": 27,
+    "question": "Where can I see my internal assessment marks?",
+    "answer": "Open Academics and select Internal Assessment to view marks uploaded by your faculty."
+  },
+  {
+    "id": 28,
+    "question": "What should I do if my exam result shows absent incorrectly?",
+    "answer": "Contact the examination office immediately with your registration details and supporting proof of attendance."
+  },
+  {
+    "id": 29,
+    "question": "How can I find the dates for supplementary examinations?",
+    "answer": "Check the Examination Notifications section for supplementary exam announcements and schedules."
+  },
+  {
+    "id": 30,
+    "question": "Who should I contact about an error in my grade card?",
+    "answer": "Contact the examination office and provide your student ID, semester, subject, and a description of the discrepancy."
+  },
+  {
+    "id": 31,
+    "question": "How can I pay my semester fees online?",
+    "answer": "Open Fees and Payments, select the outstanding semester fee, choose an available payment method, and complete the transaction."
+  },
+  {
+    "id": 32,
+    "question": "Where can I download my fee receipt?",
+    "answer": "Open Fees and Payments, go to Payment History, select the successful transaction, and download its receipt."
+  },
+  {
+    "id": 33,
+    "question": "My online fee payment was deducted but the portal still says unpaid. What should I do?",
+    "answer": "Do not immediately pay again. Save the transaction reference and contact the accounts office or payment support to verify the payment."
+  },
+  {
+    "id": 34,
+    "question": "How do I check the amount of fees I still owe?",
+    "answer": "Open Fees and Payments to view your outstanding balance and any listed dues."
+  },
+  {
+    "id": 35,
+    "question": "Can I pay college fees in installments?",
+    "answer": "Check the Fees and Payments section for installment options or contact the accounts office to confirm eligibility and applicable rules."
+  },
+  {
+    "id": 36,
+    "question": "How can I request a fee payment extension?",
+    "answer": "Contact the accounts office and submit a fee extension request with the reason and any required supporting documents."
+  },
+  {
+    "id": 37,
+    "question": "Where can I see the deadline for paying semester fees?",
+    "answer": "Check Fees and Payments for the due date and review official college notifications for deadline changes."
+  },
+  {
+    "id": 38,
+    "question": "What should I do if my fee receipt has incorrect details?",
+    "answer": "Contact the accounts office with your transaction reference and identify the incorrect information so the receipt can be reviewed."
+  },
+  {
+    "id": 39,
+    "question": "How do I access course materials on the LMS?",
+    "answer": "Sign in to the LMS, open My Courses, select your course, and browse its Materials or Resources section."
+  },
+  {
+    "id": 40,
+    "question": "Where can I find assignment instructions?",
+    "answer": "Open the relevant course in the LMS and select Assignments to view instructions, due dates, and submission requirements."
+  },
+  {
+    "id": 41,
+    "question": "How do I submit an assignment through the LMS?",
+    "answer": "Open the course, select the assignment, upload the required file, and click Submit before the deadline."
+  },
+  {
+    "id": 42,
+    "question": "Can I replace an assignment file after submitting it?",
+    "answer": "Check whether the assignment permits resubmissions. If the option is unavailable, contact the course instructor before the deadline."
+  },
+  {
+    "id": 43,
+    "question": "How can I check whether my assignment was submitted successfully?",
+    "answer": "Open the assignment page in the LMS and check its submission status and timestamp."
+  },
+  {
+    "id": 44,
+    "question": "Where can I view feedback on my submitted assignment?",
+    "answer": "Open the submitted assignment in the LMS and look for the instructor's feedback or grading section."
+  },
+  {
+    "id": 45,
+    "question": "What should I do if the LMS upload fails?",
+    "answer": "Check your internet connection and file size or format requirements, then retry. If it still fails, contact LMS support and inform your instructor before the deadline."
+  },
+  {
+    "id": 46,
+    "question": "How do I join an online class link shared by my instructor?",
+    "answer": "Open the relevant course or announcement in the LMS and select the meeting link provided by your instructor."
+  },
+  {
+    "id": 47,
+    "question": "Where can I find recorded lectures?",
+    "answer": "Open the relevant LMS course and check its Recordings or Learning Resources section."
+  },
+  {
+    "id": 48,
+    "question": "How do I contact the college library?",
+    "answer": "Use the Library section of the portal for contact information, service hours, and library announcements."
+  },
+  {
+    "id": 49,
+    "question": "How can I check whether a library book is available?",
+    "answer": "Open the Library Catalogue, search by title or author, and check the availability status of the item."
+  },
+  {
+    "id": 50,
+    "question": "How do I request a bonafide student certificate?",
+    "answer": "Open Student Services, select Certificate Requests, choose Bonafide Certificate, and submit the required details."
+  }
+]
