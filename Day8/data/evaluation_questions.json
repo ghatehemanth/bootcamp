@@ -1,0 +1,63 @@
+
+[
+  {
+    "query_id": 1,
+    "question": "How can a student become a member of the university library?",
+    "expected_source": "4.-VSKUB-library-rules-and-policy-for-iqac.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "query_id": 2,
+    "question": "For how long can students borrow library books?",
+    "expected_source": "STUDENT-HANDBOOK-2023-1.pdf",
+    "expected_pages": [26]
+  },
+  {
+    "query_id": 3,
+    "question": "How much is the late-return fine for library books?",
+    "expected_source": "STUDENT-HANDBOOK-2023-1.pdf",
+    "expected_pages": [28]
+  },
+  {
+    "query_id": 4,
+    "question": "What documents must students display to enter the examination centre?",
+    "expected_source": "Examination_Manual_02-11-2026.pdf",
+    "expected_pages": [9, 10]
+  },
+  {
+    "query_id": 5,
+    "question": "How long is the application window for examination re-evaluation?",
+    "expected_source": "Examination_Manual_02-11-2026.pdf",
+    "expected_pages": [19]
+  },
+  {
+    "query_id": 6,
+    "question": "Where are examination results published, and how long do students have to report errors?",
+    "expected_source": "Examination_Manual_02-11-2026.pdf",
+    "expected_pages": [32]
+  },
+  {
+    "query_id": 7,
+    "question": "What is the minimum attendance required in each course?",
+    "expected_source": "STUDENT-HANDBOOK-2023-1.pdf",
+    "expected_pages": [10]
+  },
+  {
+    "query_id": 8,
+    "question": "What punishments can be imposed for ragging?",
+    "expected_source": "STUDENT-HANDBOOK-2023-1.pdf",
+    "expected_pages": [37]
+  },
+  {
+    "query_id": 9,
+    "question": "What must a student do if they lose their university identity card?",
+    "expected_source": "STUDENT-HANDBOOK-2023-1.pdf",
+    "expected_pages": [15]
+  },
+  {
+    "query_id": 10,
+    "question": "What happens if a student loses a library book and cannot replace it?",
+    "expected_source": "STUDENT-HANDBOOK-2023-1.pdf",
+    "expected_pages": [28]
+  }
+]
