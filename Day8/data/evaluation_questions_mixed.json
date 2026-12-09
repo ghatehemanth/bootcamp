@@ -1,0 +1,63 @@
+
+[
+  {
+    "query_id": 1,
+    "question": "ஒரு மாணவர் பல்கலைக்கழக நூலகத்தில் உறுப்பினராக எப்படிச் சேரலாம்?",
+    "expected_source": "4.-VSKUB-library-rules-and-policy-for-iqac.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "query_id": 2,
+    "question": "For how long can students borrow library books?",
+    "expected_source": "STUDENT-HANDBOOK-2023-1.pdf",
+    "expected_pages": [26]
+  },
+  {
+    "query_id": 3,
+    "question": "நூலகப் புத்தகத்தைத் தாமதமாகத் திருப்பிக் கொடுத்தால் எவ்வளவு அபராதம் செலுத்த வேண்டும்?",
+    "expected_source": "STUDENT-HANDBOOK-2023-1.pdf",
+    "expected_pages": [28]
+  },
+  {
+    "query_id": 4,
+    "question": "தேர்வு மையத்திற்குள் செல்ல மாணவர்கள் எந்த ஆவணங்களைக் காட்ட வேண்டும்?",
+    "expected_source": "Examination_Manual_02-11-2026.pdf",
+    "expected_pages": [9, 10]
+  },
+  {
+    "query_id": 5,
+    "question": "How long is the application window for examination re-evaluation?",
+    "expected_source": "Examination_Manual_02-11-2026.pdf",
+    "expected_pages": [19]
+  },
+  {
+    "query_id": 6,
+    "question": "Where are examination results published, and how long do students have to report errors?",
+    "expected_source": "Examination_Manual_02-11-2026.pdf",
+    "expected_pages": [32]
+  },
+  {
+    "query_id": 7,
+    "question": "ஒவ்வொரு பாடத்திற்கும் குறைந்தபட்ச வருகைப் பதிவு எவ்வளவு இருக்க வேண்டும்?",
+    "expected_source": "STUDENT-HANDBOOK-2023-1.pdf",
+    "expected_pages": [10]
+  },
+  {
+    "query_id": 8,
+    "question": "What punishments can be imposed for ragging?",
+    "expected_source": "STUDENT-HANDBOOK-2023-1.pdf",
+    "expected_pages": [37]
+  },
+  {
+    "query_id": 9,
+    "question": "பல்கலைக்கழக அடையாள அட்டையைத் தொலைத்துவிட்டால் மாணவர் என்ன செய்ய வேண்டும்?",
+    "expected_source": "STUDENT-HANDBOOK-2023-1.pdf",
+    "expected_pages": [15]
+  },
+  {
+    "query_id": 10,
+    "question": "What happens if a student loses a library book and cannot replace it?",
+    "expected_source": "STUDENT-HANDBOOK-2023-1.pdf",
+    "expected_pages": [28]
+  }
+]

@@ -38,15 +38,22 @@ def main():
         help="Chunking strategy to use",
     )
 
+    parser.add_argument(
+        "--model",
+        choices=["english", "multilingual"],
+        default="english",
+        help="Embedding model to use",
+    )
+
     args = parser.parse_args()
 
     pages = load_pages()
     chunks = create_chunks(pages, args.strategy)
 
-    model = load_model()
+    model = load_model(args.model)
     embeddings = generate_embeddings(model, chunks)
 
-    collection_name = f"day8_{args.strategy}_chunks"
+    collection_name = f"day9_{args.model}_{args.strategy}_chunks"
 
     store_chunks(chunks, embeddings, collection_name)
 
